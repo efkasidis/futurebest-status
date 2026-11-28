@@ -2538,5 +2538,21 @@
 "voice_avg": 0.982,
 "voice_min": 0.964,
 "result": "failed"
+},
+{
+"ts": "2026-11-28T23:34+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/46165596689",
+"login_days": 134,
+"slot": "2026-11-29-18",
+"theme": "คู่สมพงษ์",
+"voice": "f5:tavi1+bright",
+"best": [
+10,
+2
+],
+"voice_avg": 0.954,
+"voice_min": 0.886,
+"result": "failed"
 }
 ]
