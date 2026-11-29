@@ -1,6 +1,20 @@
 {
-"synced_at": "2026-11-29T16:16+07:00",
+"synced_at": "2026-11-29T16:25+07:00",
 "posts": [
+{
+"id": "7713521868841487668",
+"url": "https://www.tiktok.com/@futurebest88/video/7713521868841487668",
+"cover": "data/covers/7713521868841487668.jpg",
+"title": "💕 ดวงความรักวันนี้ พุ่งแรงสุดคือใคร? • 30/11/2569 🥇 ราศีเมถุน",
+"hook": "กดบันทึกไว้ดูทั้งวัน",
+"duration": "00:28",
+"privacy": "Everyone",
+"when": "2026-11-30T17:55+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7713518142076603654",
 "url": "https://www.tiktok.com/@futurebest88/video/7713518142076603654",
@@ -67,7 +81,7 @@
 "privacy": "Everyone",
 "when": "2026-11-29T11:45+07:00",
 "scheduled": false,
-"views": 83,
+"views": 84,
 "likes": 5,
 "comments": 0
 },
@@ -81,7 +95,7 @@
 "privacy": "Everyone",
 "when": "2026-11-29T09:20+07:00",
 "scheduled": false,
-"views": 70,
+"views": 71,
 "likes": 1,
 "comments": 0
 },
@@ -307,20 +321,6 @@
 "scheduled": false,
 "views": 104,
 "likes": 2,
-"comments": 0
-},
-{
-"id": "7710972446945332501",
-"url": "https://www.tiktok.com/@futurebest88/video/7710972446945332501",
-"cover": "data/covers/7710972446945332501.jpg",
-"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 23/11/2569 🥇 ราศีเมษ",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-11-23T11:55+07:00",
-"scheduled": false,
-"views": 87,
-"likes": 8,
 "comments": 0
 }
 ]
