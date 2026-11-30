@@ -2726,5 +2726,22 @@
 "voice_min": 0.933,
 "sound": "Good Things Come My Way / 02:06 · Eganderiana",
 "result": "failed"
+},
+{
+"ts": "2026-11-30T23:33+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/46462483305",
+"login_days": 132,
+"slot": "2026-12-01-12",
+"theme": "การเงินสั้น",
+"voice": "f5:tavi1+bright",
+"best": [
+0,
+1,
+2
+],
+"voice_avg": 0.968,
+"voice_min": 0.947,
+"result": "failed"
 }
 ]
