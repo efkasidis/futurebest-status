@@ -2691,5 +2691,22 @@
 ],
 "result": "scheduled",
 "scheduled_at": "2026-12-01T17:45+07:00"
+},
+{
+"ts": "2026-11-30T23:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/46460186074",
+"login_days": 132,
+"slot": "2026-12-01-07",
+"theme": "การงานสั้น",
+"voice": "f5:tavi1+bright",
+"best": [
+0,
+1,
+2
+],
+"voice_avg": 0.982,
+"voice_min": 0.963,
+"result": "failed"
 }
 ]
