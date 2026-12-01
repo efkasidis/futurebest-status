@@ -2859,5 +2859,23 @@
 "voice_avg": 0.969,
 "voice_min": 0.956,
 "result": "failed"
+},
+{
+"ts": "2026-12-02T03:42+07:00",
+"kind": "post",
+"slot": "2026-12-02-07",
+"theme": "เลือกไพ่",
+"result": "scheduled",
+"backfilled": true,
+"scheduled_at": "2026-12-02T07:10+07:00"
+},
+{
+"ts": "2026-12-02T03:42+07:00",
+"kind": "post",
+"slot": "2026-12-02-09",
+"theme": "พุ่งแรง",
+"result": "scheduled",
+"backfilled": true,
+"scheduled_at": "2026-12-02T09:30+07:00"
 }
 ]
