@@ -2863,5 +2863,23 @@
 "result": "scheduled",
 "backfilled": true,
 "scheduled_at": "2026-12-02T18:00+07:00"
+},
+{
+"ts": "2026-12-02T20:48+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/46886304172",
+"login_days": 130,
+"slot": "2026-12-03-09",
+"theme": "พุ่งแรง",
+"voice": "f5:tavi1+bright",
+"best": [
+0,
+4,
+6
+],
+"voice_avg": 0.981,
+"voice_min": 0.961,
+"sound": "Perfect Simple Day / 01:00 · Truckstop Violins",
+"result": "failed"
 }
 ]
