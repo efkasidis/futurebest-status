@@ -1,6 +1,20 @@
 {
-"synced_at": "2026-12-04T15:50+07:00",
+"synced_at": "2026-12-04T18:25+07:00",
 "posts": [
+{
+"id": "7715405617996942599",
+"url": "https://www.tiktok.com/@futurebest88/video/7715405617996942599",
+"cover": "data/covers/7715405617996942599.jpg",
+"title": "💞 3 คู่ราศีสมพงษ์ความรัก • 5/12/2569 🥇 ราศีเมถุน × ราศีตุลย์ 90% — แค่สบตาก็รู้ใ",
+"hook": "",
+"duration": "00:21",
+"privacy": "Everyone",
+"when": "2026-12-05T18:05+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7715365722485951752",
 "url": "https://www.tiktok.com/@futurebest88/video/7715365722485951752",
@@ -52,8 +66,8 @@
 "duration": "00:25",
 "privacy": "Everyone",
 "when": "2026-12-04T17:45+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 8,
 "likes": 0,
 "comments": 0
 },
@@ -67,8 +81,8 @@
 "privacy": "Everyone",
 "when": "2026-12-04T12:00+07:00",
 "scheduled": false,
-"views": 68,
-"likes": 4,
+"views": 95,
+"likes": 5,
 "comments": 0
 },
 {
@@ -81,7 +95,7 @@
 "privacy": "Everyone",
 "when": "2026-12-04T09:45+07:00",
 "scheduled": false,
-"views": 98,
+"views": 99,
 "likes": 5,
 "comments": 1
 },
@@ -308,20 +322,6 @@
 "views": 92,
 "likes": 2,
 "comments": 0
-},
-{
-"id": "7713512461768330504",
-"url": "https://www.tiktok.com/@futurebest88/video/7713512461768330504",
-"cover": "data/covers/7713512461768330504.jpg",
-"title": "เลือกไพ่ 1 ใบ • ข้อความจากจักรวาลถึงคุณ 30/11/2569 1️⃣ ไพ่ขนนก — เบาสบายรับข่าวด",
-"hook": "",
-"duration": "00:22",
-"privacy": "Everyone",
-"when": "2026-11-30T07:15+07:00",
-"scheduled": false,
-"views": 75,
-"likes": 7,
-"comments": 8
 }
 ]
 }
