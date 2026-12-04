@@ -1,5 +1,5 @@
 {
-"synced_at": "2026-12-04T10:24+07:00",
+"synced_at": "2026-12-04T12:38+07:00",
 "posts": [
 {
 "id": "7715135538038050054",
@@ -24,8 +24,8 @@
 "duration": "00:24",
 "privacy": "Everyone",
 "when": "2026-12-04T12:00+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 7,
 "likes": 0,
 "comments": 0
 },
@@ -39,8 +39,8 @@
 "privacy": "Everyone",
 "when": "2026-12-04T09:45+07:00",
 "scheduled": false,
-"views": 8,
-"likes": 1,
+"views": 74,
+"likes": 5,
 "comments": 1
 },
 {
@@ -53,7 +53,7 @@
 "privacy": "Everyone",
 "when": "2026-12-04T06:55+07:00",
 "scheduled": false,
-"views": 49,
+"views": 65,
 "likes": 1,
 "comments": 0
 },
@@ -67,8 +67,8 @@
 "privacy": "Everyone",
 "when": "2026-12-03T17:45+07:00",
 "scheduled": false,
-"views": 91,
-"likes": 0,
+"views": 94,
+"likes": 2,
 "comments": 0
 },
 {
@@ -221,7 +221,7 @@
 "privacy": "Everyone",
 "when": "2026-12-01T07:10+07:00",
 "scheduled": false,
-"views": 106,
+"views": 107,
 "likes": 5,
 "comments": 0
 },
