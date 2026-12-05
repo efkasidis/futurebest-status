@@ -2959,5 +2959,36 @@
 "result": "scheduled",
 "backfilled": true,
 "scheduled_at": "2026-12-05T18:05+07:00"
+},
+{
+"ts": "2026-12-05T10:44+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/47473688011",
+"login_days": 127,
+"slot": "2026-12-06-09",
+"theme": "พุ่งแรง",
+"best": [
+5,
+11,
+1
+],
+"sound": "Good Things Come My Way / 02:06 · Eganderiana",
+"result": "scheduled",
+"scheduled_at": "2026-12-06T09:40+07:00"
+},
+{
+"ts": "2026-12-05T10:44+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/47473688011",
+"login_days": 127,
+"slot": "2026-12-06-12",
+"theme": "การเงินสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-06T12:10+07:00"
 }
 ]
