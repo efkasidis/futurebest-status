@@ -2999,5 +2999,20 @@
 "slot": "2026-12-05-12",
 "theme": "การเงินสั้น",
 "result": "skipped"
+},
+{
+"ts": "2026-12-06T00:11+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/47545425162",
+"login_days": 127,
+"slot": "2026-12-06-18",
+"theme": "ความรักสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-06T18:10+07:00"
 }
 ]
