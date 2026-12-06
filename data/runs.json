@@ -3087,5 +3087,19 @@
 ],
 "result": "scheduled",
 "scheduled_at": "2026-12-07T18:10+07:00"
+},
+{
+"ts": "2026-12-07T05:36+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/47709084130",
+"login_days": 126,
+"slot": "2026-12-08-07",
+"theme": "การงานสั้น",
+"best": [
+0,
+1
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-08T06:55+07:00"
 }
 ]
