@@ -3034,5 +3034,35 @@
 "slot": "2026-12-05-18",
 "theme": "คู่สมพงษ์",
 "result": "skipped"
+},
+{
+"ts": "2026-12-06T10:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/47601683591",
+"login_days": 126,
+"slot": "2026-12-07-09",
+"theme": "พุ่งแรง",
+"best": [
+5,
+2,
+11
+],
+"sound": "My Perfect Little Day / 00:40 · Dusty Ford Road",
+"result": "scheduled",
+"scheduled_at": "2026-12-07T09:25+07:00"
+},
+{
+"ts": "2026-12-06T10:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/47601683591",
+"login_days": 126,
+"slot": "2026-12-07-12",
+"theme": "การเงินสั้น",
+"best": [
+0,
+1
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-07T12:10+07:00"
 }
 ]
