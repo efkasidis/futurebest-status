@@ -1,5 +1,5 @@
 {
-"synced_at": "2026-12-07T06:10+07:00",
+"synced_at": "2026-12-07T07:03+07:00",
 "posts": [
 {
 "id": "7716320922428296469",
@@ -10,6 +10,20 @@
 "duration": "00:27",
 "privacy": "Everyone",
 "when": "2026-12-08T06:55+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7716345239740435733",
+"url": "https://www.tiktok.com/@futurebest88/video/7716345239740435733",
+"cover": "data/covers/7716345239740435733.jpg",
+"title": "ถอดรหัสชาวราศีกันย์ นิสัยลึก ๆ • ตามโหราศาสตร์ไทย 1. เห็นจุดผิดก่อนใคร 2. คิดวนจ",
+"hook": "อ้างอิงดาวเจ้าเรือนและธาตุของราศี • เพื่อความบันเทิง #ถอดรหัสราศี #นิสัยราศี #โหราศาสตร์ไท",
+"duration": "00:26",
+"privacy": "Everyone",
+"when": "2026-12-07T20:40+07:00",
 "scheduled": true,
 "views": 0,
 "likes": 0,
@@ -81,8 +95,8 @@
 "privacy": "Everyone",
 "when": "2026-12-06T18:10+07:00",
 "scheduled": false,
-"views": 104,
-"likes": 8,
+"views": 105,
+"likes": 9,
 "comments": 0
 },
 {
@@ -307,20 +321,6 @@
 "scheduled": false,
 "views": 91,
 "likes": 5,
-"comments": 0
-},
-{
-"id": "7714240745179319553",
-"url": "https://www.tiktok.com/@futurebest88/video/7714240745179319553",
-"cover": "data/covers/7714240745179319553.jpg",
-"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 2/12/2569 🥇 ราศีธนู 85% — โชคใหญ่เข้าไม่หยุด 🥈 ราศีส",
-"hook": "",
-"duration": "00:23",
-"privacy": "Everyone",
-"when": "2026-12-02T09:30+07:00",
-"scheduled": false,
-"views": 120,
-"likes": 9,
 "comments": 0
 }
 ]
