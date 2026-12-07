@@ -1,6 +1,20 @@
 {
-"synced_at": "2026-12-07T07:03+07:00",
+"synced_at": "2026-12-07T10:30+07:00",
 "posts": [
+{
+"id": "7716398253595528468",
+"url": "https://www.tiktok.com/@futurebest88/video/7716398253595528468",
+"cover": "data/covers/7716398253595528468.jpg",
+"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 8/12/2569 🥇 ราศีมีน",
+"hook": "กดบันทึกไว้ดูทั้งวัน",
+"duration": "00:27",
+"privacy": "Everyone",
+"when": "2026-12-08T11:50+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7716320922428296469",
 "url": "https://www.tiktok.com/@futurebest88/video/7716320922428296469",
@@ -66,9 +80,9 @@
 "duration": "00:23",
 "privacy": "Everyone",
 "when": "2026-12-07T09:25+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 22,
+"likes": 3,
 "comments": 0
 },
 {
@@ -80,8 +94,8 @@
 "duration": "00:23",
 "privacy": "Everyone",
 "when": "2026-12-07T07:05+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 39,
 "likes": 0,
 "comments": 0
 },
@@ -95,7 +109,7 @@
 "privacy": "Everyone",
 "when": "2026-12-06T18:10+07:00",
 "scheduled": false,
-"views": 105,
+"views": 106,
 "likes": 9,
 "comments": 0
 },
@@ -308,20 +322,6 @@
 "views": 94,
 "likes": 4,
 "comments": 2
-},
-{
-"id": "7714245599197023494",
-"url": "https://www.tiktok.com/@futurebest88/video/7714245599197023494",
-"cover": "data/covers/7714245599197023494.jpg",
-"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 2/12/2569 🥇 ราศีเมษ",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-12-02T12:15+07:00",
-"scheduled": false,
-"views": 91,
-"likes": 5,
-"comments": 0
 }
 ]
 }
