@@ -1,6 +1,20 @@
 {
-"synced_at": "2026-12-10T04:37+07:00",
+"synced_at": "2026-12-10T05:19+07:00",
 "posts": [
+{
+"id": "7717431887018462516",
+"url": "https://www.tiktok.com/@futurebest88/video/7717431887018462516",
+"cover": "data/covers/7717431887018462516.jpg",
+"title": "เลือกไพ่ 1 ใบ • ข้อความจากจักรวาลถึงคุณ 11/12/2569 1️⃣ ไพ่ต้นไม้ — ก้าวหน้ามั่นค",
+"hook": "",
+"duration": "00:22",
+"privacy": "Everyone",
+"when": "2026-12-11T07:05+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7717308574308830484",
 "url": "https://www.tiktok.com/@futurebest88/video/7717308574308830484",
@@ -38,6 +52,20 @@
 "duration": "00:24",
 "privacy": "Everyone",
 "when": "2026-12-10T11:45+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7717430395024854273",
+"url": "https://www.tiktok.com/@futurebest88/video/7717430395024854273",
+"cover": "data/covers/7717430395024854273.jpg",
+"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 10/12/2569 🥇 ราศีเมษ 95% — โชคใหญ่เปิดทางรวย 🥈 ราศีส",
+"hook": "",
+"duration": "00:23",
+"privacy": "Everyone",
+"when": "2026-12-10T09:45+07:00",
 "scheduled": true,
 "views": 0,
 "likes": 0,
@@ -294,34 +322,6 @@
 "views": 93,
 "likes": 4,
 "comments": 1
-},
-{
-"id": "7715132215130213640",
-"url": "https://www.tiktok.com/@futurebest88/video/7715132215130213640",
-"cover": "data/covers/7715132215130213640.jpg",
-"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 4/12/2569 🥇 ราศีมังกร",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:24",
-"privacy": "Everyone",
-"when": "2026-12-04T12:00+07:00",
-"scheduled": false,
-"views": 100,
-"likes": 6,
-"comments": 0
-},
-{
-"id": "7715129052218084660",
-"url": "https://www.tiktok.com/@futurebest88/video/7715129052218084660",
-"cover": "data/covers/7715129052218084660.jpg",
-"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 4/12/2569 🥇 ราศีมังกร 95% — งานเงินรุ่งผู้ใหญ่หนุน 🥈",
-"hook": "",
-"duration": "00:29",
-"privacy": "Everyone",
-"when": "2026-12-04T09:45+07:00",
-"scheduled": false,
-"views": 102,
-"likes": 5,
-"comments": 2
 }
 ]
 }
