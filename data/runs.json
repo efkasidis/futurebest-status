@@ -3338,5 +3338,32 @@
 "voice_avg": 0.987,
 "voice_min": 0.944,
 "result": "preview"
+},
+{
+"ts": "2026-12-10T05:19+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/48416569757",
+"login_days": 123,
+"slot": "2026-12-10-09",
+"theme": "พุ่งแรง",
+"best": [
+3,
+7,
+11
+],
+"sound": "My Perfect Little Day / 00:40 · Dusty Ford Road",
+"result": "scheduled",
+"scheduled_at": "2026-12-10T09:45+07:00"
+},
+{
+"ts": "2026-12-10T05:19+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/48416569757",
+"login_days": 123,
+"slot": "2026-12-11-07",
+"theme": "เลือกไพ่",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-11T07:05+07:00"
 }
 ]
