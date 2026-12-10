@@ -3427,5 +3427,14 @@
 "slot": "2026-12-10-12",
 "theme": "การเงินสั้น",
 "result": "skipped"
+},
+{
+"ts": "2026-12-10T17:35+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/48523473915",
+"login_days": 122,
+"slot": "2026-12-10-12",
+"theme": "การเงินสั้น",
+"result": "failed"
 }
 ]
