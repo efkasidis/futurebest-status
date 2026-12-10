@@ -1,5 +1,5 @@
 {
-"synced_at": "2026-12-10T05:19+07:00",
+"synced_at": "2026-12-10T07:29+07:00",
 "posts": [
 {
 "id": "7717431887018462516",
@@ -16,12 +16,12 @@
 "comments": 0
 },
 {
-"id": "7717308574308830484",
-"url": "https://www.tiktok.com/@futurebest88/video/7717308574308830484",
-"cover": "data/covers/7717308574308830484.jpg",
+"id": "7717465386249162004",
+"url": "https://www.tiktok.com/@futurebest88/video/7717465386249162004",
+"cover": "data/covers/7717465386249162004.jpg",
 "title": "ถอดรหัสชาวราศีธนู นิสัยลึก ๆ • ตามโหราศาสตร์ไทย 1. อยากทำต้องทำทันที 2. แบกปัญหา",
 "hook": "อ้างอิงดาวเจ้าเรือนและธาตุของราศี • เพื่อความบันเทิง #ถอดรหัสราศี #นิสัยราศี #โหราศาสตร์ไท",
-"duration": "00:28",
+"duration": "00:29",
 "privacy": "Everyone",
 "when": "2026-12-10T20:35+07:00",
 "scheduled": true,
@@ -80,9 +80,9 @@
 "duration": "00:26",
 "privacy": "Everyone",
 "when": "2026-12-10T07:05+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 15,
+"likes": 2,
 "comments": 0
 },
 {
