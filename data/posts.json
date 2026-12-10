@@ -1,6 +1,34 @@
 {
-"synced_at": "2026-12-10T08:16+07:00",
+"synced_at": "2026-12-10T12:46+07:00",
 "posts": [
+{
+"id": "7717546937804705076",
+"url": "https://www.tiktok.com/@futurebest88/video/7717546937804705076",
+"cover": "data/covers/7717546937804705076.jpg",
+"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 11/12/2569 🥇 ราศีเมษ",
+"hook": "กดบันทึกไว้ดูทั้งวัน",
+"duration": "00:27",
+"privacy": "Everyone",
+"when": "2026-12-11T12:05+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7717545515931520276",
+"url": "https://www.tiktok.com/@futurebest88/video/7717545515931520276",
+"cover": "data/covers/7717545515931520276.jpg",
+"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 11/12/2569 🥇 ราศีเมษ 95% — รับทรัพย์ก้อนใหญ่ 🥈 ราศีส",
+"hook": "",
+"duration": "00:23",
+"privacy": "Everyone",
+"when": "2026-12-11T09:20+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7717431887018462516",
 "url": "https://www.tiktok.com/@futurebest88/video/7717431887018462516",
@@ -52,10 +80,10 @@
 "duration": "00:24",
 "privacy": "Everyone",
 "when": "2026-12-10T11:45+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
-"comments": 0
+"scheduled": false,
+"views": 16,
+"likes": 1,
+"comments": 1
 },
 {
 "id": "7717430395024854273",
@@ -66,9 +94,9 @@
 "duration": "00:23",
 "privacy": "Everyone",
 "when": "2026-12-10T09:45+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 54,
+"likes": 5,
 "comments": 0
 },
 {
@@ -81,8 +109,8 @@
 "privacy": "Everyone",
 "when": "2026-12-10T07:05+07:00",
 "scheduled": false,
-"views": 21,
-"likes": 4,
+"views": 110,
+"likes": 15,
 "comments": 0
 },
 {
@@ -95,7 +123,7 @@
 "privacy": "Everyone",
 "when": "2026-12-08T20:40+07:00",
 "scheduled": false,
-"views": 102,
+"views": 103,
 "likes": 6,
 "comments": 0
 },
@@ -123,7 +151,7 @@
 "privacy": "Everyone",
 "when": "2026-12-08T11:50+07:00",
 "scheduled": false,
-"views": 104,
+"views": 105,
 "likes": 4,
 "comments": 0
 },
@@ -137,7 +165,7 @@
 "privacy": "Everyone",
 "when": "2026-12-08T06:55+07:00",
 "scheduled": false,
-"views": 93,
+"views": 94,
 "likes": 3,
 "comments": 0
 },
@@ -294,34 +322,6 @@
 "views": 92,
 "likes": 5,
 "comments": 0
-},
-{
-"id": "7715355967323393298",
-"url": "https://www.tiktok.com/@futurebest88/video/7715355967323393298",
-"cover": "data/covers/7715355967323393298.jpg",
-"title": "💼 ดวงการงานวันนี้ พุ่งแรงสุดคือใคร? • 5/12/2569 🥇 ราศีเมถุน",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:28",
-"privacy": "Everyone",
-"when": "2026-12-05T06:55+07:00",
-"scheduled": false,
-"views": 85,
-"likes": 6,
-"comments": 0
-},
-{
-"id": "7715135538038050054",
-"url": "https://www.tiktok.com/@futurebest88/video/7715135538038050054",
-"cover": "data/covers/7715135538038050054.jpg",
-"title": "💕 ดวงความรักวันนี้ พุ่งแรงสุดคือใคร? • 4/12/2569 🥇 ราศีพฤษภ",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:25",
-"privacy": "Everyone",
-"when": "2026-12-04T17:45+07:00",
-"scheduled": false,
-"views": 93,
-"likes": 4,
-"comments": 1
 }
 ]
 }
