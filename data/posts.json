@@ -1,6 +1,48 @@
 {
-"synced_at": "2026-12-11T03:23+07:00",
+"synced_at": "2026-12-11T07:16+07:00",
 "posts": [
+{
+"id": "7717832784315698452",
+"url": "https://www.tiktok.com/@futurebest88/video/7717832784315698452",
+"cover": "data/covers/7717832784315698452.jpg",
+"title": "💼 ดวงการงานวันนี้ พุ่งแรงสุดคือใคร? • 12/12/2569 🥇 ราศีเมษ",
+"hook": "กดบันทึกไว้ดูทั้งวัน",
+"duration": "00:25",
+"privacy": "Everyone",
+"when": "2026-12-12T06:50+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7717831358441180436",
+"url": "https://www.tiktok.com/@futurebest88/video/7717831358441180436",
+"cover": "data/covers/7717831358441180436.jpg",
+"title": "ถอดรหัสชาวราศีมังกร นิสัยลึก ๆ • ตามโหราศาสตร์ไทย 1. จริงจังเรื่องงาน 2. เครียดส",
+"hook": "",
+"duration": "00:29",
+"privacy": "Everyone",
+"when": "2026-12-11T20:25+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7717830185944501525",
+"url": "https://www.tiktok.com/@futurebest88/video/7717830185944501525",
+"cover": "data/covers/7717830185944501525.jpg",
+"title": "💞 3 คู่ราศีสมพงษ์ความรัก • 11/12/2569 🥇 ราศีตุลย์ × ราศีกุมภ์ 90% — สบตาก็รู้ใจก",
+"hook": "",
+"duration": "00:23",
+"privacy": "Everyone",
+"when": "2026-12-11T18:15+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7717546937804705076",
 "url": "https://www.tiktok.com/@futurebest88/video/7717546937804705076",
@@ -38,8 +80,8 @@
 "duration": "00:22",
 "privacy": "Everyone",
 "when": "2026-12-11T07:05+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 9,
 "likes": 0,
 "comments": 0
 },
@@ -53,8 +95,8 @@
 "privacy": "Everyone",
 "when": "2026-12-10T20:35+07:00",
 "scheduled": false,
-"views": 79,
-"likes": 2,
+"views": 103,
+"likes": 4,
 "comments": 1
 },
 {
@@ -67,7 +109,7 @@
 "privacy": "Everyone",
 "when": "2026-12-10T17:55+07:00",
 "scheduled": false,
-"views": 74,
+"views": 77,
 "likes": 6,
 "comments": 2
 },
@@ -123,7 +165,7 @@
 "privacy": "Everyone",
 "when": "2026-12-08T20:40+07:00",
 "scheduled": false,
-"views": 105,
+"views": 106,
 "likes": 6,
 "comments": 0
 },
@@ -278,48 +320,6 @@
 "when": "2026-12-06T09:40+07:00",
 "scheduled": false,
 "views": 91,
-"likes": 5,
-"comments": 0
-},
-{
-"id": "7715405617996942599",
-"url": "https://www.tiktok.com/@futurebest88/video/7715405617996942599",
-"cover": "data/covers/7715405617996942599.jpg",
-"title": "💞 3 คู่ราศีสมพงษ์ความรัก • 5/12/2569 🥇 ราศีเมถุน × ราศีตุลย์ 90% — แค่สบตาก็รู้ใ",
-"hook": "",
-"duration": "00:21",
-"privacy": "Everyone",
-"when": "2026-12-05T18:05+07:00",
-"scheduled": false,
-"views": 81,
-"likes": 2,
-"comments": 0
-},
-{
-"id": "7715365722485951752",
-"url": "https://www.tiktok.com/@futurebest88/video/7715365722485951752",
-"cover": "data/covers/7715365722485951752.jpg",
-"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 5/12/2569 🥇 ราศีเมถุน",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:28",
-"privacy": "Everyone",
-"when": "2026-12-05T12:00+07:00",
-"scheduled": false,
-"views": 88,
-"likes": 7,
-"comments": 2
-},
-{
-"id": "7715361335411887368",
-"url": "https://www.tiktok.com/@futurebest88/video/7715361335411887368",
-"cover": "data/covers/7715361335411887368.jpg",
-"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 5/12/2569 🥇 ราศีเมถุน 100% — รับโชคใหญ่จัดเต็ม 🥈 ราศ",
-"hook": "",
-"duration": "00:24",
-"privacy": "Everyone",
-"when": "2026-12-05T09:35+07:00",
-"scheduled": false,
-"views": 92,
 "likes": 5,
 "comments": 0
 }
