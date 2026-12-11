@@ -3518,5 +3518,30 @@
 ],
 "result": "scheduled",
 "scheduled_at": "2026-12-12T11:45+07:00"
+},
+{
+"ts": "2026-12-11T18:44+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/48773593693",
+"login_days": 121,
+"slot": "2026-12-12-18",
+"theme": "ความรักสั้น",
+"best": [
+0,
+1
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-12T18:15+07:00"
+},
+{
+"ts": "2026-12-11T18:44+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/48773593693",
+"login_days": 121,
+"slot": "2026-12-12-20",
+"theme": "ถอดรหัสราศี",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-12T20:25+07:00"
 }
 ]
