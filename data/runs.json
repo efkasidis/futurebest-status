@@ -3592,5 +3592,30 @@
 "slot": "2026-12-12-12",
 "theme": "การเงินสั้น",
 "result": "skipped"
+},
+{
+"ts": "2026-12-12T18:59+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/48970510321",
+"login_days": 120,
+"slot": "2026-12-13-18",
+"theme": "คู่สมพงษ์",
+"best": [
+4,
+8
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-13T18:15+07:00"
+},
+{
+"ts": "2026-12-12T18:59+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/48970510321",
+"login_days": 120,
+"slot": "2026-12-13-20",
+"theme": "ถอดรหัสราศี",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-13T20:20+07:00"
 }
 ]
