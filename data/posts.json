@@ -1,6 +1,34 @@
 {
-"synced_at": "2026-12-12T14:45+07:00",
+"synced_at": "2026-12-12T18:59+07:00",
 "posts": [
+{
+"id": "7718385175763176711",
+"url": "https://www.tiktok.com/@futurebest88/video/7718385175763176711",
+"cover": "data/covers/7718385175763176711.jpg",
+"title": "ถอดรหัสชาวราศีมีน นิสัยลึก ๆ • ตามโหราศาสตร์ไทย 1. ขี้สงสารใจอ่อนง่าย 2. ปฏิเสธค",
+"hook": "อ้างอิงดาวเจ้าเรือนและธาตุของราศี • เพื่อความบันเทิง #ถอดรหัสราศี #นิสัยราศี #โหราศาสตร์ไท",
+"duration": "00:29",
+"privacy": "Everyone",
+"when": "2026-12-13T20:20+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7718383959142452498",
+"url": "https://www.tiktok.com/@futurebest88/video/7718383959142452498",
+"cover": "data/covers/7718383959142452498.jpg",
+"title": "💞 3 คู่ราศีสมพงษ์ความรัก • 13/12/2569 🥇 ราศีพฤษภ × ราศีกันย์ 90% — มองตาก็รู้ใจก",
+"hook": "",
+"duration": "00:23",
+"privacy": "Everyone",
+"when": "2026-12-13T18:15+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7718319180289756423",
 "url": "https://www.tiktok.com/@futurebest88/video/7718319180289756423",
@@ -66,8 +94,8 @@
 "duration": "00:25",
 "privacy": "Everyone",
 "when": "2026-12-12T18:15+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 6,
 "likes": 0,
 "comments": 0
 },
@@ -81,9 +109,9 @@
 "privacy": "Everyone",
 "when": "2026-12-12T11:45+07:00",
 "scheduled": false,
-"views": 49,
-"likes": 11,
-"comments": 0
+"views": 99,
+"likes": 15,
+"comments": 8
 },
 {
 "id": "7717946249021787398",
@@ -95,8 +123,8 @@
 "privacy": "Everyone",
 "when": "2026-12-12T09:45+07:00",
 "scheduled": false,
-"views": 61,
-"likes": 5,
+"views": 81,
+"likes": 7,
 "comments": 2
 },
 {
@@ -109,8 +137,8 @@
 "privacy": "Everyone",
 "when": "2026-12-12T06:50+07:00",
 "scheduled": false,
-"views": 86,
-"likes": 2,
+"views": 99,
+"likes": 3,
 "comments": 0
 },
 {
@@ -123,7 +151,7 @@
 "privacy": "Everyone",
 "when": "2026-12-11T20:25+07:00",
 "scheduled": false,
-"views": 95,
+"views": 97,
 "likes": 7,
 "comments": 0
 },
@@ -293,34 +321,6 @@
 "scheduled": false,
 "views": 105,
 "likes": 4,
-"comments": 0
-},
-{
-"id": "7716320922428296469",
-"url": "https://www.tiktok.com/@futurebest88/video/7716320922428296469",
-"cover": "data/covers/7716320922428296469.jpg",
-"title": "💼 ดวงการงานวันนี้ พุ่งแรงสุดคือใคร? • 8/12/2569 🥇 ราศีมีน",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-12-08T06:55+07:00",
-"scheduled": false,
-"views": 94,
-"likes": 3,
-"comments": 0
-},
-{
-"id": "7716345239740435733",
-"url": "https://www.tiktok.com/@futurebest88/video/7716345239740435733",
-"cover": "data/covers/7716345239740435733.jpg",
-"title": "ถอดรหัสชาวราศีกันย์ นิสัยลึก ๆ • ตามโหราศาสตร์ไทย 1. เห็นจุดผิดก่อนใคร 2. คิดวนจ",
-"hook": "อ้างอิงดาวเจ้าเรือนและธาตุของราศี • เพื่อความบันเทิง #ถอดรหัสราศี #นิสัยราศี #โหราศาสตร์ไท",
-"duration": "00:26",
-"privacy": "Everyone",
-"when": "2026-12-07T20:40+07:00",
-"scheduled": false,
-"views": 100,
-"likes": 3,
 "comments": 0
 }
 ]
