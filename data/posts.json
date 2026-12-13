@@ -1,6 +1,48 @@
 {
-"synced_at": "2026-12-13T09:33+07:00",
+"synced_at": "2026-12-13T13:09+07:00",
 "posts": [
+{
+"id": "7718666020113616135",
+"url": "https://www.tiktok.com/@futurebest88/video/7718666020113616135",
+"cover": "data/covers/7718666020113616135.jpg",
+"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 14/12/2569 🥇 ราศีกันย์",
+"hook": "กดบันทึกไว้ดูทั้งวัน 🙏 พิมพ์ \"สาธุ 99\" รับพลังดีเข้าตัว",
+"duration": "00:26",
+"privacy": "Everyone",
+"when": "2026-12-14T11:55+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7718664665693195538",
+"url": "https://www.tiktok.com/@futurebest88/video/7718664665693195538",
+"cover": "data/covers/7718664665693195538.jpg",
+"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 14/12/2569 🥇 ราศีกันย์ 100% — รับโชคใหญ่รอบทิศ 🥈 ราศ",
+"hook": "",
+"duration": "00:23",
+"privacy": "Everyone",
+"when": "2026-12-14T09:30+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7718663409495002375",
+"url": "https://www.tiktok.com/@futurebest88/video/7718663409495002375",
+"cover": "data/covers/7718663409495002375.jpg",
+"title": "เลือกไพ่ 1 ใบ • ข้อความจากจักรวาลถึงคุณ 14/12/2569 1️⃣ ไพ่ดวงดาว — โชคใหญ่ไม่คาด",
+"hook": "",
+"duration": "00:23",
+"privacy": "Everyone",
+"when": "2026-12-14T06:45+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7718385175763176711",
 "url": "https://www.tiktok.com/@futurebest88/video/7718385175763176711",
@@ -38,8 +80,8 @@
 "duration": "00:25",
 "privacy": "Everyone",
 "when": "2026-12-13T12:15+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 10,
 "likes": 0,
 "comments": 0
 },
@@ -53,8 +95,8 @@
 "privacy": "Everyone",
 "when": "2026-12-13T09:15+07:00",
 "scheduled": false,
-"views": 13,
-"likes": 0,
+"views": 49,
+"likes": 2,
 "comments": 0
 },
 {
@@ -67,7 +109,7 @@
 "privacy": "Everyone",
 "when": "2026-12-13T06:50+07:00",
 "scheduled": false,
-"views": 20,
+"views": 57,
 "likes": 1,
 "comments": 0
 },
@@ -81,7 +123,7 @@
 "privacy": "Everyone",
 "when": "2026-12-12T20:25+07:00",
 "scheduled": false,
-"views": 97,
+"views": 98,
 "likes": 6,
 "comments": 0
 },
@@ -95,7 +137,7 @@
 "privacy": "Everyone",
 "when": "2026-12-12T18:15+07:00",
 "scheduled": false,
-"views": 87,
+"views": 106,
 "likes": 3,
 "comments": 1
 },
@@ -279,48 +321,6 @@
 "scheduled": false,
 "views": 115,
 "likes": 15,
-"comments": 0
-},
-{
-"id": "7716581138961009940",
-"url": "https://www.tiktok.com/@futurebest88/video/7716581138961009940",
-"cover": "data/covers/7716581138961009940.jpg",
-"title": "ถอดรหัสชาวราศีตุลย์ นิสัยลึก ๆ • ตามโหราศาสตร์ไทย 1. คิดนานเพราะใส่ใจ 2. ยอมเหนื",
-"hook": "",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-12-08T20:40+07:00",
-"scheduled": false,
-"views": 107,
-"likes": 6,
-"comments": 0
-},
-{
-"id": "7716579219714690324",
-"url": "https://www.tiktok.com/@futurebest88/video/7716579219714690324",
-"cover": "data/covers/7716579219714690324.jpg",
-"title": "💕 ดวงความรักวันนี้ พุ่งแรงสุดคือใคร? • 8/12/2569 🥇 ราศีมีน",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-12-08T18:05+07:00",
-"scheduled": false,
-"views": 88,
-"likes": 4,
-"comments": 0
-},
-{
-"id": "7716398253595528468",
-"url": "https://www.tiktok.com/@futurebest88/video/7716398253595528468",
-"cover": "data/covers/7716398253595528468.jpg",
-"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 8/12/2569 🥇 ราศีมีน",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-12-08T11:50+07:00",
-"scheduled": false,
-"views": 105,
-"likes": 4,
 "comments": 0
 }
 ]
