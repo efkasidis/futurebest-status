@@ -3671,5 +3671,16 @@
 ],
 "result": "scheduled",
 "scheduled_at": "2026-12-14T17:50+07:00"
+},
+{
+"ts": "2026-12-13T20:14+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/49113488815",
+"login_days": 119,
+"slot": "2026-12-14-20",
+"theme": "ถอดรหัสราศี",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-14T20:20+07:00"
 }
 ]
