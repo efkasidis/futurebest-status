@@ -1,6 +1,20 @@
 {
-"synced_at": "2026-12-13T17:56+07:00",
+"synced_at": "2026-12-13T20:15+07:00",
 "posts": [
+{
+"id": "7718775845480959239",
+"url": "https://www.tiktok.com/@futurebest88/video/7718775845480959239",
+"cover": "data/covers/7718775845480959239.jpg",
+"title": "ถอดรหัสชาวราศีเมษ นิสัยลึก ๆ • ตามโหราศาสตร์ไทย 1. คิดปุ๊บทำปั๊บ 2. ชอบแบกเรื่อง",
+"hook": "",
+"duration": "00:27",
+"privacy": "Everyone",
+"when": "2026-12-14T20:20+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7718720592383364359",
 "url": "https://www.tiktok.com/@futurebest88/video/7718720592383364359",
@@ -80,8 +94,8 @@
 "duration": "00:23",
 "privacy": "Everyone",
 "when": "2026-12-13T18:15+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 27,
 "likes": 0,
 "comments": 0
 },
@@ -95,7 +109,7 @@
 "privacy": "Everyone",
 "when": "2026-12-13T12:15+07:00",
 "scheduled": false,
-"views": 70,
+"views": 91,
 "likes": 6,
 "comments": 0
 },
@@ -109,7 +123,7 @@
 "privacy": "Everyone",
 "when": "2026-12-13T09:15+07:00",
 "scheduled": false,
-"views": 89,
+"views": 97,
 "likes": 3,
 "comments": 0
 },
@@ -207,7 +221,7 @@
 "privacy": "Everyone",
 "when": "2026-12-11T20:25+07:00",
 "scheduled": false,
-"views": 100,
+"views": 101,
 "likes": 7,
 "comments": 0
 },
@@ -308,20 +322,6 @@
 "views": 100,
 "likes": 7,
 "comments": 4
-},
-{
-"id": "7717430395024854273",
-"url": "https://www.tiktok.com/@futurebest88/video/7717430395024854273",
-"cover": "data/covers/7717430395024854273.jpg",
-"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 10/12/2569 🥇 ราศีเมษ 95% — โชคใหญ่เปิดทางรวย 🥈 ราศีส",
-"hook": "",
-"duration": "00:23",
-"privacy": "Everyone",
-"when": "2026-12-10T09:45+07:00",
-"scheduled": false,
-"views": 110,
-"likes": 6,
-"comments": 0
 }
 ]
 }
