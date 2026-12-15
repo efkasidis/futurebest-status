@@ -1,5 +1,5 @@
 {
-"synced_at": "2026-12-15T05:48+07:00",
+"synced_at": "2026-12-15T15:14+07:00",
 "posts": [
 {
 "id": "7719294570613280008",
@@ -52,9 +52,9 @@
 "duration": "00:26",
 "privacy": "Everyone",
 "when": "2026-12-15T12:05+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 26,
+"likes": 1,
 "comments": 0
 },
 {
@@ -66,9 +66,9 @@
 "duration": "00:24",
 "privacy": "Everyone",
 "when": "2026-12-15T09:35+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 73,
+"likes": 2,
 "comments": 0
 },
 {
@@ -80,10 +80,10 @@
 "duration": "00:26",
 "privacy": "Everyone",
 "when": "2026-12-15T07:05+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 88,
 "likes": 0,
-"comments": 0
+"comments": 1
 },
 {
 "id": "7718775845480959239",
@@ -95,8 +95,8 @@
 "privacy": "Everyone",
 "when": "2026-12-14T20:20+07:00",
 "scheduled": false,
-"views": 91,
-"likes": 2,
+"views": 119,
+"likes": 5,
 "comments": 0
 },
 {
@@ -109,7 +109,7 @@
 "privacy": "Everyone",
 "when": "2026-12-14T17:50+07:00",
 "scheduled": false,
-"views": 100,
+"views": 106,
 "likes": 10,
 "comments": 0
 },
@@ -137,7 +137,7 @@
 "privacy": "Everyone",
 "when": "2026-12-14T09:30+07:00",
 "scheduled": false,
-"views": 92,
+"views": 93,
 "likes": 2,
 "comments": 0
 },
@@ -165,7 +165,7 @@
 "privacy": "Everyone",
 "when": "2026-12-13T20:20+07:00",
 "scheduled": false,
-"views": 120,
+"views": 121,
 "likes": 4,
 "comments": 0
 },
@@ -235,7 +235,7 @@
 "privacy": "Everyone",
 "when": "2026-12-12T20:25+07:00",
 "scheduled": false,
-"views": 107,
+"views": 109,
 "likes": 7,
 "comments": 0
 },
@@ -249,7 +249,7 @@
 "privacy": "Everyone",
 "when": "2026-12-12T18:15+07:00",
 "scheduled": false,
-"views": 109,
+"views": 110,
 "likes": 3,
 "comments": 1
 },
@@ -319,7 +319,7 @@
 "privacy": "Everyone",
 "when": "2026-12-11T18:15+07:00",
 "scheduled": false,
-"views": 95,
+"views": 96,
 "likes": 6,
 "comments": 0
 }
