@@ -3764,5 +3764,62 @@
 "best": [],
 "result": "scheduled",
 "scheduled_at": "2026-12-16T06:50+07:00"
+},
+{
+"ts": "2026-12-15T19:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/49533607920",
+"login_days": 117,
+"slot": "2026-12-16-09",
+"theme": "พุ่งแรง",
+"best": [
+5,
+9,
+11
+],
+"sound": "My Perfect Little Day / 00:40 · Dusty Ford Road",
+"result": "scheduled",
+"scheduled_at": "2026-12-16T09:15+07:00"
+},
+{
+"ts": "2026-12-15T19:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/49533607920",
+"login_days": 117,
+"slot": "2026-12-16-12",
+"theme": "การเงินสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-16T12:00+07:00"
+},
+{
+"ts": "2026-12-15T19:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/49533607920",
+"login_days": 117,
+"slot": "2026-12-16-18",
+"theme": "ความรักสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-16T17:50+07:00"
+},
+{
+"ts": "2026-12-15T19:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/49533607920",
+"login_days": 117,
+"slot": "2026-12-16-20",
+"theme": "ถอดรหัสราศี",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-16T20:15+07:00"
 }
 ]
