@@ -3857,5 +3857,69 @@
 "slot": "2026-12-17-18",
 "theme": "คู่สมพงษ์",
 "result": "skipped"
+},
+{
+"ts": "2026-12-18T03:20+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50139432819",
+"login_days": 115,
+"slot": "2026-12-18-07",
+"theme": "เลือกไพ่",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-18T07:00+07:00"
+},
+{
+"ts": "2026-12-18T03:20+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50139432819",
+"login_days": 115,
+"slot": "2026-12-18-09",
+"theme": "พุ่งแรง",
+"best": [
+6,
+10,
+2
+],
+"sound": "Pearl Tide Waltz / 00:51 · Nate Orville",
+"result": "scheduled",
+"scheduled_at": "2026-12-18T09:45+07:00"
+},
+{
+"ts": "2026-12-18T03:20+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50139432819",
+"login_days": 115,
+"slot": "2026-12-18-12",
+"theme": "การเงินสั้น",
+"best": [
+0
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-18T12:15+07:00"
+},
+{
+"ts": "2026-12-18T03:20+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50139432819",
+"login_days": 115,
+"slot": "2026-12-18-18",
+"theme": "ความรักสั้น",
+"best": [
+0
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-18T18:00+07:00"
+},
+{
+"ts": "2026-12-18T03:20+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50139432819",
+"login_days": 115,
+"slot": "2026-12-18-20",
+"theme": "ถอดรหัสราศี",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-18T20:40+07:00"
 }
 ]
