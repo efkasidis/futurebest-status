@@ -1,21 +1,5 @@
 [
 {
-"ts": "2026-11-02T05:34+07:00",
-"kind": "test",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/41357520283",
-"login_days": 161,
-"slot": "2026-11-01-18",
-"theme": "ความรัก",
-"voice": "f5:ref_13",
-"best": [
-2,
-10
-],
-"voice_avg": 0.981,
-"voice_min": 0.952,
-"result": "preview"
-},
-{
 "ts": "2026-11-02T05:56+07:00",
 "kind": "test",
 "run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/41358795970",
@@ -3942,6 +3926,15 @@
 "login_days": 114,
 "slot": "2026-12-18-07",
 "theme": "เลือกไพ่",
+"result": "skipped"
+},
+{
+"ts": "2026-12-18T15:33+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50257696318",
+"login_days": 114,
+"slot": "2026-12-18-09",
+"theme": "พุ่งแรง",
 "result": "skipped"
 }
 ]
