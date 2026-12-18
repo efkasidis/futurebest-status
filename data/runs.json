@@ -3921,5 +3921,34 @@
 "best": [],
 "result": "scheduled",
 "scheduled_at": "2026-12-18T20:40+07:00"
+},
+{
+"ts": "2026-12-18T08:37+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50200377887",
+"login_days": 114,
+"slot": "2026-12-19-07",
+"theme": "การงานสั้น",
+"best": [
+0
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-19T07:05+07:00"
+},
+{
+"ts": "2026-12-18T08:37+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50200377887",
+"login_days": 114,
+"slot": "2026-12-19-09",
+"theme": "พุ่งแรง",
+"best": [
+6,
+10,
+2
+],
+"sound": "단 하나의 빛 / 00:46 · 미림동 철물점",
+"result": "scheduled",
+"scheduled_at": "2026-12-19T09:30+07:00"
 }
 ]
