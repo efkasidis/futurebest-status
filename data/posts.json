@@ -1,6 +1,20 @@
 {
-"synced_at": "2026-12-18T18:28+07:00",
+"synced_at": "2026-12-18T23:42+07:00",
 "posts": [
+{
+"id": "7720684744400243986",
+"url": "https://www.tiktok.com/@futurebest88/video/7720684744400243986",
+"cover": "data/covers/7720684744400243986.jpg",
+"title": "ถอดรหัสชาวราศีกันย์ ตอนมีความรัก • ตามโหราศาสตร์ไทย 1. ใส่ใจเรื่องสุขภาพแฟน 2. ช",
+"hook": "อ้างอิงดาวเจ้าเรือนและธาตุของราศี • เพื่อความบันเทิง #ถอดรหัสราศี #นิสัยราศี #โหราศาสตร์ไท",
+"duration": "00:28",
+"privacy": "Everyone",
+"when": "2026-12-19T20:30+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7720603633183739144",
 "url": "https://www.tiktok.com/@futurebest88/video/7720603633183739144",
@@ -66,9 +80,9 @@
 "duration": "00:28",
 "privacy": "Everyone",
 "when": "2026-12-18T20:40+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 66,
+"likes": 1,
 "comments": 0
 },
 {
@@ -81,8 +95,8 @@
 "privacy": "Everyone",
 "when": "2026-12-18T18:00+07:00",
 "scheduled": false,
-"views": 8,
-"likes": 0,
+"views": 80,
+"likes": 2,
 "comments": 0
 },
 {
@@ -95,8 +109,8 @@
 "privacy": "Everyone",
 "when": "2026-12-18T12:15+07:00",
 "scheduled": false,
-"views": 87,
-"likes": 2,
+"views": 119,
+"likes": 3,
 "comments": 0
 },
 {
@@ -109,7 +123,7 @@
 "privacy": "Everyone",
 "when": "2026-12-18T09:45+07:00",
 "scheduled": false,
-"views": 83,
+"views": 100,
 "likes": 1,
 "comments": 0
 },
@@ -123,7 +137,7 @@
 "privacy": "Everyone",
 "when": "2026-12-18T07:00+07:00",
 "scheduled": false,
-"views": 102,
+"views": 103,
 "likes": 4,
 "comments": 5
 },
@@ -308,20 +322,6 @@
 "views": 98,
 "likes": 12,
 "comments": 4
-},
-{
-"id": "7718664665693195538",
-"url": "https://www.tiktok.com/@futurebest88/video/7718664665693195538",
-"cover": "data/covers/7718664665693195538.jpg",
-"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 14/12/2569 🥇 ราศีกันย์ 100% — รับโชคใหญ่รอบทิศ 🥈 ราศ",
-"hook": "",
-"duration": "00:23",
-"privacy": "Everyone",
-"when": "2026-12-14T09:30+07:00",
-"scheduled": false,
-"views": 93,
-"likes": 2,
-"comments": 0
 }
 ]
 }
