@@ -1,36 +1,5 @@
 [
 {
-"ts": "2026-11-02T08:39+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/41371773798",
-"login_days": 160,
-"slot": "2026-11-03-09",
-"theme": "โชคลาภ",
-"best": [
-5,
-9,
-11
-],
-"sound": "Felt Room Window / 02:47 · Tessa Galloway",
-"result": "scheduled",
-"scheduled_at": "2026-11-03T09:45+07:00"
-},
-{
-"ts": "2026-11-02T12:52+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/41395773077",
-"login_days": 160,
-"slot": "2026-11-02-12",
-"theme": "การเงิน",
-"voice": "f5:ref_13",
-"best": [
-2
-],
-"voice_avg": 0.978,
-"voice_min": 0.955,
-"result": "post_unconfirmed"
-},
-{
 "ts": "2026-11-02T13:06+07:00",
 "kind": "post",
 "run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/41397669723",
@@ -3924,5 +3893,27 @@
 ],
 "result": "scheduled",
 "scheduled_at": "2026-12-19T18:15+07:00"
+},
+{
+"ts": "2026-12-18T23:42+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50339694744",
+"login_days": 114,
+"slot": "2026-12-19-20",
+"theme": "ถอดรหัสราศี",
+"voice": "f5:tavi1+bright",
+"best": [],
+"voice_avg": 0.988,
+"voice_min": 0.96,
+"result": "failed"
+},
+{
+"ts": "2026-12-18T23:42+07:00",
+"kind": "post",
+"slot": "2026-12-19-20",
+"theme": "ถอดรหัสราศี",
+"result": "scheduled",
+"backfilled": true,
+"scheduled_at": "2026-12-19T20:30+07:00"
 }
 ]
