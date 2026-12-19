@@ -1,6 +1,34 @@
 {
-"synced_at": "2026-12-19T17:23+07:00",
+"synced_at": "2026-12-19T21:11+07:00",
 "posts": [
+{
+"id": "7721016824611228936",
+"url": "https://www.tiktok.com/@futurebest88/video/7721016824611228936",
+"cover": "data/covers/7721016824611228936.jpg",
+"title": "ถอดรหัสชาวราศีตุลย์ ตอนมีความรัก • ตามโหราศาสตร์ไทย 1. ตามใจแฟนเก่งสุด 2. ลังเลจ",
+"hook": "",
+"duration": "00:28",
+"privacy": "Everyone",
+"when": "2026-12-20T20:40+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7721015785904196872",
+"url": "https://www.tiktok.com/@futurebest88/video/7721015785904196872",
+"cover": "data/covers/7721015785904196872.jpg",
+"title": "💕 ดวงความรักวันนี้ พุ่งแรงสุดคือใคร? • 20/12/2569 🥇 ราศีกุมภ์",
+"hook": "กดบันทึกไว้ดูทั้งวัน",
+"duration": "00:28",
+"privacy": "Everyone",
+"when": "2026-12-20T17:45+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7720931841984711954",
 "url": "https://www.tiktok.com/@futurebest88/video/7720931841984711954",
@@ -52,9 +80,9 @@
 "duration": "00:28",
 "privacy": "Everyone",
 "when": "2026-12-19T20:30+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 20,
+"likes": 2,
 "comments": 0
 },
 {
@@ -66,9 +94,9 @@
 "duration": "00:23",
 "privacy": "Everyone",
 "when": "2026-12-19T18:15+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 76,
+"likes": 2,
 "comments": 0
 },
 {
@@ -81,8 +109,8 @@
 "privacy": "Everyone",
 "when": "2026-12-19T12:00+07:00",
 "scheduled": false,
-"views": 79,
-"likes": 1,
+"views": 91,
+"likes": 2,
 "comments": 0
 },
 {
@@ -95,8 +123,8 @@
 "privacy": "Everyone",
 "when": "2026-12-19T09:30+07:00",
 "scheduled": false,
-"views": 92,
-"likes": 1,
+"views": 106,
+"likes": 2,
 "comments": 0
 },
 {
@@ -109,8 +137,8 @@
 "privacy": "Everyone",
 "when": "2026-12-19T07:05+07:00",
 "scheduled": false,
-"views": 100,
-"likes": 1,
+"views": 109,
+"likes": 2,
 "comments": 0
 },
 {
@@ -123,7 +151,7 @@
 "privacy": "Everyone",
 "when": "2026-12-18T20:40+07:00",
 "scheduled": false,
-"views": 102,
+"views": 103,
 "likes": 3,
 "comments": 0
 },
@@ -221,7 +249,7 @@
 "privacy": "Everyone",
 "when": "2026-12-16T12:00+07:00",
 "scheduled": false,
-"views": 95,
+"views": 96,
 "likes": 4,
 "comments": 2
 },
@@ -294,34 +322,6 @@
 "views": 92,
 "likes": 5,
 "comments": 0
-},
-{
-"id": "7719289870446808338",
-"url": "https://www.tiktok.com/@futurebest88/video/7719289870446808338",
-"cover": "data/covers/7719289870446808338.jpg",
-"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 15/12/2569 🥇 ราศีเมถุน 100% — โชคใหญ่ไหลมาทุกทาง 🥈 ร",
-"hook": "🙏 พิมพ์ \"สาธุ 99\" รับพลังดีเข้าตัว ช่วงวันเกิดตามเกณฑ์ที่ช่องใช้ • เพื่อความบันเทิง #ดวงพุ",
-"duration": "00:24",
-"privacy": "Everyone",
-"when": "2026-12-15T09:35+07:00",
-"scheduled": false,
-"views": 107,
-"likes": 5,
-"comments": 0
-},
-{
-"id": "7719288726710455559",
-"url": "https://www.tiktok.com/@futurebest88/video/7719288726710455559",
-"cover": "data/covers/7719288726710455559.jpg",
-"title": "💼 ดวงการงานวันนี้ พุ่งแรงสุดคือใคร? • 15/12/2569 🥇 ราศีเมษ",
-"hook": "กดบันทึกไว้ดูทั้งวัน",
-"duration": "00:26",
-"privacy": "Everyone",
-"when": "2026-12-15T07:05+07:00",
-"scheduled": false,
-"views": 108,
-"likes": 1,
-"comments": 1
 }
 ]
 }
