@@ -2,14 +2,6 @@
 {
 "ts": "2026-11-07T00:44+07:00",
 "kind": "post",
-"slot": "2026-11-01-18",
-"theme": "ความรัก",
-"result": "posted",
-"backfilled": true
-},
-{
-"ts": "2026-11-07T00:44+07:00",
-"kind": "post",
 "slot": "2026-11-05-07",
 "theme": "การงาน",
 "result": "scheduled",
@@ -3871,5 +3863,14 @@
 ],
 "result": "scheduled",
 "scheduled_at": "2026-12-22T18:00+07:00"
+},
+{
+"ts": "2026-12-21T19:51+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/50799995076",
+"login_days": 111,
+"slot": "2026-12-21-12",
+"theme": "การเงินสั้น",
+"result": "skipped"
 }
 ]
