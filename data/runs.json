@@ -4,22 +4,6 @@
 "kind": "post",
 "run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/42494918817",
 "login_days": 154,
-"slot": "2026-11-09-09",
-"theme": "พุ่งแรง",
-"best": [
-1,
-5,
-7
-],
-"sound": "Maybe I See You / 00:43 · Dale Cormick",
-"result": "scheduled",
-"scheduled_at": "2026-11-09T09:15+07:00"
-},
-{
-"ts": "2026-11-08T23:00+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/42494918817",
-"login_days": 154,
 "slot": "2026-11-09-12",
 "theme": "การเงิน",
 "best": [
@@ -3863,6 +3847,15 @@
 "login_days": 109,
 "slot": "2026-12-23-12",
 "theme": "การเงินสั้น",
+"result": "skipped"
+},
+{
+"ts": "2026-12-23T15:56+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/51291796053",
+"login_days": 109,
+"slot": "2026-12-23-09",
+"theme": "พุ่งแรง",
 "result": "skipped"
 }
 ]
