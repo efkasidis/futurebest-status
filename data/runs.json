@@ -1,14 +1,5 @@
 [
 {
-"ts": "2026-11-11T01:38+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/42846809761",
-"login_days": 152,
-"slot": "2026-11-10-18",
-"theme": "ความรัก",
-"result": "failed"
-},
-{
 "ts": "2026-11-11T02:12+07:00",
 "kind": "post",
 "run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/42878183999",
@@ -3824,5 +3815,18 @@
 "sound": "شكراً لربي / 00:55 · كاظم الشمري",
 "result": "scheduled",
 "scheduled_at": "2026-12-26T09:20+07:00"
+},
+{
+"ts": "2026-12-25T10:21+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/51713936783",
+"login_days": 107,
+"slot": "2026-12-26-12",
+"theme": "การเงินสั้น",
+"best": [
+0
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-26T12:05+07:00"
 }
 ]
