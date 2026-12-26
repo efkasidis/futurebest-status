@@ -1,5 +1,5 @@
 {
-"synced_at": "2026-12-26T16:51+07:00",
+"synced_at": "2026-12-26T18:21+07:00",
 "posts": [
 {
 "id": "7723546546909744405",
@@ -24,9 +24,9 @@
 "duration": "00:27",
 "privacy": "Everyone",
 "when": "2026-12-26T18:05+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 18,
+"likes": 2,
 "comments": 0
 },
 {
@@ -39,7 +39,7 @@
 "privacy": "Everyone",
 "when": "2026-12-26T12:05+07:00",
 "scheduled": false,
-"views": 31,
+"views": 38,
 "likes": 1,
 "comments": 0
 },
@@ -53,8 +53,8 @@
 "privacy": "Everyone",
 "when": "2026-12-26T09:20+07:00",
 "scheduled": false,
-"views": 104,
-"likes": 5,
+"views": 126,
+"likes": 6,
 "comments": 0
 },
 {
@@ -67,7 +67,7 @@
 "privacy": "Everyone",
 "when": "2026-12-26T07:05+07:00",
 "scheduled": false,
-"views": 69,
+"views": 70,
 "likes": 1,
 "comments": 0
 },
@@ -81,7 +81,7 @@
 "privacy": "Everyone",
 "when": "2026-12-25T20:25+07:00",
 "scheduled": false,
-"views": 77,
+"views": 79,
 "likes": 1,
 "comments": 0
 },
@@ -95,7 +95,7 @@
 "privacy": "Everyone",
 "when": "2026-12-25T18:15+07:00",
 "scheduled": false,
-"views": 133,
+"views": 143,
 "likes": 4,
 "comments": 0
 },
