@@ -2,15 +2,6 @@
 {
 "ts": "2026-11-13T19:46+07:00",
 "kind": "post",
-"slot": "2026-11-14-07",
-"theme": "การงาน",
-"result": "scheduled",
-"backfilled": true,
-"scheduled_at": "2026-11-14T07:15+07:00"
-},
-{
-"ts": "2026-11-13T19:46+07:00",
-"kind": "post",
 "slot": "2026-11-14-09",
 "theme": "พุ่งแรง",
 "result": "scheduled",
@@ -3815,6 +3806,15 @@
 "login_days": 104,
 "slot": "2026-12-28-12",
 "theme": "การเงินสั้น",
+"result": "skipped"
+},
+{
+"ts": "2026-12-28T17:01+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52271342797",
+"login_days": 104,
+"slot": "2026-12-28-09",
+"theme": "พุ่งแรง",
 "result": "skipped"
 }
 ]
