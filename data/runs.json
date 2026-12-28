@@ -1,79 +1,5 @@
 [
 {
-"ts": "2026-11-12T00:10+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43051144054",
-"login_days": 151,
-"slot": "2026-11-12-18",
-"theme": "ความรัก",
-"best": [
-3,
-7
-],
-"result": "scheduled",
-"scheduled_at": "2026-11-12T17:45+07:00"
-},
-{
-"ts": "2026-11-12T14:45+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43114863768",
-"login_days": 150,
-"slot": "2026-11-13-07",
-"theme": "เลือกไพ่",
-"best": [],
-"result": "scheduled",
-"scheduled_at": "2026-11-13T07:05+07:00"
-},
-{
-"ts": "2026-11-12T14:45+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43114863768",
-"login_days": 150,
-"slot": "2026-11-13-09",
-"theme": "พุ่งแรง",
-"best": [
-7,
-3,
-9
-],
-"sound": "Mini Vlog / 01:18 · Neyaraf",
-"result": "scheduled",
-"scheduled_at": "2026-11-13T09:20+07:00"
-},
-{
-"ts": "2026-11-12T14:45+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43114863768",
-"login_days": 150,
-"slot": "2026-11-13-12",
-"theme": "การเงิน",
-"best": [
-3,
-7,
-11
-],
-"result": "scheduled",
-"scheduled_at": "2026-11-13T12:10+07:00"
-},
-{
-"ts": "2026-11-12T14:48+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43177770722",
-"login_days": 150,
-"slot": "2026-11-12-12",
-"theme": "การเงิน",
-"result": "skipped"
-},
-{
-"ts": "2026-11-12T15:58+07:00",
-"kind": "post",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43187225728",
-"login_days": 150,
-"slot": "2026-11-12-12",
-"theme": "การเงิน",
-"result": "skipped"
-},
-{
 "ts": "2026-11-12T17:11+07:00",
 "kind": "post",
 "run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43196107192",
@@ -3813,5 +3739,92 @@
 "slot": "2026-12-26-18",
 "theme": "ความรักสั้น",
 "result": "skipped"
+},
+{
+"ts": "2026-12-28T11:04+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52159731833",
+"login_days": 104,
+"slot": "2026-12-28-12",
+"theme": "การเงินสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-28T11:50+07:00"
+},
+{
+"ts": "2026-12-28T11:04+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52159731833",
+"login_days": 104,
+"slot": "2026-12-28-18",
+"theme": "ความรักสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-28T17:45+07:00"
+},
+{
+"ts": "2026-12-28T11:04+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52159731833",
+"login_days": 104,
+"slot": "2026-12-28-20",
+"theme": "ถอดรหัสราศี",
+"best": [],
+"result": "scheduled",
+"scheduled_at": "2026-12-28T20:35+07:00"
+},
+{
+"ts": "2026-12-28T11:04+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52159731833",
+"login_days": 104,
+"slot": "2026-12-29-07",
+"theme": "การงานสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-29T07:00+07:00"
+},
+{
+"ts": "2026-12-28T11:04+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52159731833",
+"login_days": 104,
+"slot": "2026-12-29-09",
+"theme": "พุ่งแรง",
+"best": [
+11,
+3,
+7
+],
+"sound": "Magical Snow Globe / 00:47 · Marva Kintzley",
+"result": "scheduled",
+"scheduled_at": "2026-12-29T09:25+07:00"
+},
+{
+"ts": "2026-12-28T11:04+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52159731833",
+"login_days": 104,
+"slot": "2026-12-29-12",
+"theme": "การเงินสั้น",
+"best": [
+0,
+1,
+2
+],
+"result": "scheduled",
+"scheduled_at": "2026-12-29T12:00+07:00"
 }
 ]
