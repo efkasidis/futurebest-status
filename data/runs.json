@@ -1,40 +1,5 @@
 [
 {
-"ts": "2026-11-13T19:46+07:00",
-"kind": "post",
-"slot": "2026-11-14-09",
-"theme": "พุ่งแรง",
-"result": "scheduled",
-"backfilled": true,
-"scheduled_at": "2026-11-14T09:40+07:00"
-},
-{
-"ts": "2026-11-13T19:46+07:00",
-"kind": "post",
-"slot": "2026-11-14-12",
-"theme": "การเงิน",
-"result": "scheduled",
-"backfilled": true,
-"scheduled_at": "2026-11-14T11:55+07:00"
-},
-{
-"ts": "2026-11-13T20:01+07:00",
-"kind": "test",
-"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43426471538",
-"login_days": 149,
-"slot": "2026-11-14-09",
-"theme": "พุ่งแรง",
-"voice": "f5:ref_13+bright",
-"best": [
-7,
-3,
-9
-],
-"voice_avg": 0.971,
-"voice_min": 0.951,
-"result": "preview"
-},
-{
 "ts": "2026-11-13T20:13+07:00",
 "kind": "test",
 "run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/43430702325",
@@ -3816,5 +3781,36 @@
 "slot": "2026-12-28-09",
 "theme": "พุ่งแรง",
 "result": "skipped"
+},
+{
+"ts": "2026-12-29T10:22+07:00",
+"kind": "post",
+"run_url": "https://github.com/efkasidis/tiktok-horoscope-bot/actions/runs/52307621960",
+"login_days": 103,
+"slot": "2026-12-29-20",
+"theme": "ถอดรหัสราศี",
+"voice": "f5:tavi1+bright",
+"best": [],
+"voice_avg": 0.971,
+"voice_min": 0.896,
+"result": "failed"
+},
+{
+"ts": "2026-12-29T10:22+07:00",
+"kind": "post",
+"slot": "2026-12-29-18",
+"theme": "คู่สมพงษ์",
+"result": "scheduled",
+"backfilled": true,
+"scheduled_at": "2026-12-29T17:45+07:00"
+},
+{
+"ts": "2026-12-29T10:22+07:00",
+"kind": "post",
+"slot": "2026-12-29-20",
+"theme": "ถอดรหัสราศี",
+"result": "scheduled",
+"backfilled": true,
+"scheduled_at": "2026-12-29T20:35+07:00"
 }
 ]
