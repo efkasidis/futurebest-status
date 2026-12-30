@@ -280,13 +280,16 @@ const SHORT_SINCE=new Date(2026,10,16);
 function themeOn(s,d){const t=themeOn0(s,d);return d>=SHORT_SINCE&&['การเงิน','การงาน','ความรัก'].includes(t)?t+'สั้น':t}
 // รอบ 20:30 ถอดรหัสราศี (ตั้งแต่ 7 ธ.ค. 2569) วนราศีละวัน เริ่มที่กันย์ ทุก 12 วันเปลี่ยนมุม
 const TR_SINCE=new Date(2026,11,7),TR_ORDER=['กันย์','ตุลย์','พิจิก','ธนู','มังกร','กุมภ์','มีน','เมษ','พฤษภ','เมถุน','กรกฎ','สิงห์'],TR_ANGLES=['นิสัยลึก ๆ','ตอนมีความรัก','ตอนทำงาน','เรื่องเงิน'];
-function traitsOn(d){const n=Math.max(0,Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-TR_SINCE)/86400000));return {sign:TR_ORDER[n%12],angle:TR_ANGLES[Math.floor(n/12)%TR_ANGLES.length]}}
-function themeOn0(s,d){if(s.h===20)return 'ถอดรหัสราศี';if(s.h===18&&d>=PAIR_SINCE&&Math.round((d-PAIR_SINCE)/86400000)%2===0)return 'คู่สมพงษ์';const extra=d.getFullYear()===2026&&d.getMonth()===10&&d.getDate()===7;return s.h===7&&(extra||PICK_DAYS.includes(d.getDay())&&d>=PICK_SINCE)?'เลือกไพ่':s.theme}
+// แทนเลือกไพ่ด้วยถอดรหัสราศีชั่วคราว (เฉพาะวันเลือกไพ่ ครบ 12 คลิปแล้วกลับเอง): ค่าเดียวกับ SWAP_* ใน slots.py
+const SWAP_SINCE=new Date(2027,0,3),SWAP_COUNT=12;
+function swapIndex(s,d){const day=new Date(d.getFullYear(),d.getMonth(),d.getDate());if(s.h!==7||day<SWAP_SINCE||!PICK_DAYS.includes(day.getDay()))return -1;let k=0;for(const x=new Date(SWAP_SINCE);x<day;x.setDate(x.getDate()+1))if(PICK_DAYS.includes(x.getDay()))k++;return k<SWAP_COUNT?k:-1}
+function traitsOn(d,s){const n=Math.max(0,Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-TR_SINCE)/86400000));const k=s?swapIndex(s,d):-1;if(k>=0)return {sign:TR_ORDER[(k+1)%12],angle:'นิสัยประจำราศี'};return {sign:TR_ORDER[n%12],angle:TR_ANGLES[Math.floor(n/12)%TR_ANGLES.length]}}
+function themeOn0(s,d){if(s.h===20||swapIndex(s,d)>=0)return 'ถอดรหัสราศี';if(s.h===18&&d>=PAIR_SINCE&&Math.round((d-PAIR_SINCE)/86400000)%2===0)return 'คู่สมพงษ์';const extra=d.getFullYear()===2026&&d.getMonth()===10&&d.getDate()===7;return s.h===7&&(extra||PICK_DAYS.includes(d.getDay())&&d>=PICK_SINCE)?'เลือกไพ่':s.theme}
 const KIND={'เลือกไพ่':['🔮','เลือกไพ่ 1 ใบ','k-pick'],'การงาน':['💼','ดวงการงาน',''],'พุ่งแรง':['🏆','ดวงพุ่งแรง','k-rank'],'โชคลาภ':['🍀','ดวงโชคลาภ',''],'การเงิน':['💰','ดวงการเงิน',''],'ความรัก':['💕','ดวงความรัก',''],'คู่สมพงษ์':['💞','คู่สมพงษ์','k-pair'],'การเงินสั้น':['💰','การเงิน 30 วิ','k-rank'],'การงานสั้น':['💼','การงาน 30 วิ','k-rank'],'ความรักสั้น':['💕','ความรัก 30 วิ','k-rank'],'ถอดรหัสราศี':['🧩','ถอดรหัสราศี','k-pick']};
 function renderPlan(now){
   const today=new Date(now);today.setHours(0,0,0,0);const rows=[];
   for(let i=0;i<7;i++){const d=new Date(today);d.setDate(d.getDate()+i);
-    const chips=SLOTS.map(s=>{const th=themeOn(s,d);let [ic,name,cls]=KIND[th]||['✨',TL(th),''];if(th==='ถอดรหัสราศี')name='ถอดรหัส'+traitsOn(d).sign;const due=new Date(d);due.setHours(s.h,s.m,0,0);
+    const chips=SLOTS.map(s=>{const th=themeOn(s,d);let [ic,name,cls]=KIND[th]||['✨',TL(th),''];if(th==='ถอดรหัสราศี')name='ถอดรหัส'+traitsOn(d,s).sign;const due=new Date(d);due.setHours(s.h,s.m,0,0);
       return `<div class="chip2 ${cls} ${due<now?'past':''}"><b>${pad(s.h)}:${pad(s.m)}</b><span>${ic} ${name}</span></div>`}).join('');
     rows.push(`<li><div class="day ${i===0?'now':''}">${i===0?'วันนี้':DAYS[d.getDay()]}<small>${d.getDate()} ${MONTHS[d.getMonth()]}</small></div><div class="chips">${chips}</div></li>`)}
   $('plan').innerHTML=rows.join('');
