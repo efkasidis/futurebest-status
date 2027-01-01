@@ -1,6 +1,90 @@
 {
-"synced_at": "2026-12-30T16:39+07:00",
+"synced_at": "2027-01-01T20:09+07:00",
 "posts": [
+{
+"id": "7725824699464207636",
+"url": "https://www.tiktok.com/@futurebest88/video/7725824699464207636",
+"cover": "data/covers/7725824699464207636.jpg",
+"title": "ถอดรหัสชาวราศีพิจิก ตอนทำงาน • ตามโหราศาสตร์ไทย 1. ทำงานเงียบเงียบสำเร็จ 2. สงสั",
+"hook": "",
+"duration": "00:29",
+"privacy": "Everyone",
+"when": "2027-01-02T20:40+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7725823601563176212",
+"url": "https://www.tiktok.com/@futurebest88/video/7725823601563176212",
+"cover": "data/covers/7725823601563176212.jpg",
+"title": "💞 3 คู่ราศีสมพงษ์ความรัก • 2/1/2570 🥇 ราศีเมถุน × ราศีตุลย์ 88% — มองตาก็รู้ใจทั",
+"hook": "",
+"duration": "00:23",
+"privacy": "Everyone",
+"when": "2027-01-02T18:15+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7725821903104970005",
+"url": "https://www.tiktok.com/@futurebest88/video/7725821903104970005",
+"cover": "data/covers/7725821903104970005.jpg",
+"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 2/1/2570 🥇 ราศีเมถุน",
+"hook": "กดบันทึกไว้ดูทั้งวัน 🙏 พิมพ์ \"สาธุ 99\" รับพลังดีเข้าตัว",
+"duration": "00:27",
+"privacy": "Everyone",
+"when": "2027-01-02T12:05+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7725819802635242773",
+"url": "https://www.tiktok.com/@futurebest88/video/7725819802635242773",
+"cover": "data/covers/7725819802635242773.jpg",
+"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 2/1/2570 🥇 ราศีเมถุน 95% — สำเร็จทุกเรื่องใหญ่ 🥈 ราศ",
+"hook": "🙏 พิมพ์ \"สาธุ 99\" รับพลังดีเข้าตัว ช่วงวันเกิดตามเกณฑ์ที่ช่องใช้ • เพื่อความบันเทิง #ดวงพุ",
+"duration": "00:25",
+"privacy": "Everyone",
+"when": "2027-01-02T09:30+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7725817486402260244",
+"url": "https://www.tiktok.com/@futurebest88/video/7725817486402260244",
+"cover": "data/covers/7725817486402260244.jpg",
+"title": "💼 ดวงการงานวันนี้ พุ่งแรงสุดคือใคร? • 2/1/2570 🥇 ราศีเมถุน",
+"hook": "กดบันทึกไว้ดูทั้งวัน",
+"duration": "00:28",
+"privacy": "Everyone",
+"when": "2027-01-02T06:55+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
+{
+"id": "7725815619404483861",
+"url": "https://www.tiktok.com/@futurebest88/video/7725815619404483861",
+"cover": "data/covers/7725815619404483861.jpg",
+"title": "ถอดรหัสชาวราศีตุลย์ ตอนทำงาน • ตามโหราศาสตร์ไทย 1. ชอบทำงานร่วมทีม 2. ตัดสินใจเล",
+"hook": "",
+"duration": "00:29",
+"privacy": "Everyone",
+"when": "2027-01-01T20:40+07:00",
+"scheduled": true,
+"views": 0,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "7724925511721307410",
 "url": "https://www.tiktok.com/@futurebest88/video/7724925511721307410",
@@ -10,9 +94,9 @@
 "duration": "00:29",
 "privacy": "Everyone",
 "when": "2026-12-31T20:15+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 120,
+"likes": 2,
 "comments": 0
 },
 {
@@ -24,9 +108,9 @@
 "duration": "00:23",
 "privacy": "Everyone",
 "when": "2026-12-31T18:10+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 122,
+"likes": 5,
 "comments": 0
 },
 {
@@ -38,10 +122,10 @@
 "duration": "00:26",
 "privacy": "Everyone",
 "when": "2026-12-31T11:45+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
-"comments": 0
+"scheduled": false,
+"views": 141,
+"likes": 7,
+"comments": 1
 },
 {
 "id": "7724920106568109330",
@@ -52,10 +136,10 @@
 "duration": "00:24",
 "privacy": "Everyone",
 "when": "2026-12-31T09:15+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
-"comments": 0
+"scheduled": false,
+"views": 168,
+"likes": 4,
+"comments": 2
 },
 {
 "id": "7724917535774182663",
@@ -66,8 +150,8 @@
 "duration": "00:26",
 "privacy": "Everyone",
 "when": "2026-12-31T07:10+07:00",
-"scheduled": true,
-"views": 0,
+"scheduled": false,
+"views": 77,
 "likes": 0,
 "comments": 0
 },
@@ -80,10 +164,10 @@
 "duration": "00:26",
 "privacy": "Everyone",
 "when": "2026-12-30T20:20+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
-"comments": 0
+"scheduled": false,
+"views": 158,
+"likes": 3,
+"comments": 2
 },
 {
 "id": "7724570990159613191",
@@ -94,9 +178,9 @@
 "duration": "00:28",
 "privacy": "Everyone",
 "when": "2026-12-30T18:00+07:00",
-"scheduled": true,
-"views": 0,
-"likes": 0,
+"scheduled": false,
+"views": 90,
+"likes": 4,
 "comments": 0
 },
 {
@@ -109,7 +193,7 @@
 "privacy": "Everyone",
 "when": "2026-12-30T11:55+07:00",
 "scheduled": false,
-"views": 89,
+"views": 140,
 "likes": 4,
 "comments": 0
 },
@@ -123,9 +207,9 @@
 "privacy": "Everyone",
 "when": "2026-12-30T09:35+07:00",
 "scheduled": false,
-"views": 87,
-"likes": 3,
-"comments": 1
+"views": 112,
+"likes": 5,
+"comments": 2
 },
 {
 "id": "7724563390550625543",
@@ -137,9 +221,9 @@
 "privacy": "Everyone",
 "when": "2026-12-30T07:15+07:00",
 "scheduled": false,
-"views": 95,
-"likes": 1,
-"comments": 0
+"views": 184,
+"likes": 4,
+"comments": 1
 },
 {
 "id": "7724560350288416018",
@@ -151,7 +235,7 @@
 "privacy": "Everyone",
 "when": "2026-12-29T20:35+07:00",
 "scheduled": false,
-"views": 97,
+"views": 108,
 "likes": 1,
 "comments": 0
 },
@@ -165,7 +249,7 @@
 "privacy": "Everyone",
 "when": "2026-12-29T17:45+07:00",
 "scheduled": false,
-"views": 119,
+"views": 132,
 "likes": 5,
 "comments": 2
 },
@@ -193,7 +277,7 @@
 "privacy": "Everyone",
 "when": "2026-12-29T09:25+07:00",
 "scheduled": false,
-"views": 128,
+"views": 130,
 "likes": 5,
 "comments": 2
 },
@@ -221,7 +305,7 @@
 "privacy": "Everyone",
 "when": "2026-12-28T20:35+07:00",
 "scheduled": false,
-"views": 168,
+"views": 171,
 "likes": 9,
 "comments": 1
 },
@@ -235,92 +319,8 @@
 "privacy": "Everyone",
 "when": "2026-12-28T17:45+07:00",
 "scheduled": false,
-"views": 155,
+"views": 162,
 "likes": 10,
-"comments": 2
-},
-{
-"id": "7724187352054107410",
-"url": "https://www.tiktok.com/@futurebest88/video/7724187352054107410",
-"cover": "data/covers/7724187352054107410.jpg",
-"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 28/12/2569 🥇 ราศีเมษ",
-"hook": "กดบันทึกไว้ดูทั้งวัน 🙏 พิมพ์ \"สาธุ 99\" รับพลังดีเข้าตัว",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-12-28T11:50+07:00",
-"scheduled": false,
-"views": 214,
-"likes": 7,
-"comments": 2
-},
-{
-"id": "7723690482018110741",
-"url": "https://www.tiktok.com/@futurebest88/video/7723690482018110741",
-"cover": "data/covers/7723690482018110741.jpg",
-"title": "ถอดรหัสชาวราศีพฤษภ ตอนมีความรัก • ตามโหราศาสตร์ไทย 1. รักยาวนานมั่นคง 2. แสนงอนด",
-"hook": "",
-"duration": "00:27",
-"privacy": "Everyone",
-"when": "2026-12-27T20:25+07:00",
-"scheduled": false,
-"views": 185,
-"likes": 3,
-"comments": 0
-},
-{
-"id": "7723688946646945045",
-"url": "https://www.tiktok.com/@futurebest88/video/7723688946646945045",
-"cover": "data/covers/7723688946646945045.jpg",
-"title": "💞 3 คู่ราศีสมพงษ์ความรัก • 27/12/2569 🥇 ราศีพิจิก × ราศีมีน 90% — มองตาก็รู้ใจกั",
-"hook": "",
-"duration": "00:23",
-"privacy": "Everyone",
-"when": "2026-12-27T18:10+07:00",
-"scheduled": false,
-"views": 97,
-"likes": 2,
-"comments": 0
-},
-{
-"id": "7723686110991338753",
-"url": "https://www.tiktok.com/@futurebest88/video/7723686110991338753",
-"cover": "data/covers/7723686110991338753.jpg",
-"title": "💰 ดวงการเงินวันนี้ พุ่งแรงสุดคือใคร? • 27/12/2569 🥇 ราศีมีน",
-"hook": "กดบันทึกไว้ดูทั้งวัน 🙏 พิมพ์ \"สาธุ 99\" รับพลังดีเข้าตัว",
-"duration": "00:26",
-"privacy": "Everyone",
-"when": "2026-12-27T12:05+07:00",
-"scheduled": false,
-"views": 103,
-"likes": 1,
-"comments": 0
-},
-{
-"id": "7723683920943893781",
-"url": "https://www.tiktok.com/@futurebest88/video/7723683920943893781",
-"cover": "data/covers/7723683920943893781.jpg",
-"title": "🏆 ราศีดวงพุ่งแรง 3 อันดับ • 27/12/2569 🥇 ราศีมีน 95% — สมหวังครบทุกด้าน 🥈 ราศีพิ",
-"hook": "🙏 พิมพ์ \"สาธุ 99\" รับพลังดีเข้าตัว ช่วงวันเกิดตามเกณฑ์ที่ช่องใช้ • เพื่อความบันเทิง #ดวงพุ",
-"duration": "00:23",
-"privacy": "Everyone",
-"when": "2026-12-27T09:30+07:00",
-"scheduled": false,
-"views": 117,
-"likes": 3,
-"comments": 0
-},
-{
-"id": "7723678976782191878",
-"url": "https://www.tiktok.com/@futurebest88/video/7723678976782191878",
-"cover": "data/covers/7723678976782191878.jpg",
-"title": "เลือกไพ่ 1 ใบ • ข้อความจากจักรวาลถึงคุณ 27/12/2569 1️⃣ ไพ่ต้นไม้ — ก้าวหน้ามั่นค",
-"hook": "",
-"duration": "00:24",
-"privacy": "Everyone",
-"when": "2026-12-27T07:05+07:00",
-"scheduled": false,
-"views": 123,
-"likes": 2,
 "comments": 2
 }
 ]
